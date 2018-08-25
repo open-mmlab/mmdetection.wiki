@@ -35,4 +35,3 @@ The first release will contain implementations of RPN, Faster R-CNN, Mask R-CNN,
 - [ ] Add support for R-CNN
 - [ ] Add support for R-FCN
 
-## v0.8.0 (before)
